@@ -1,0 +1,418 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\mukth\\OneDrive\\Desktop\\M1Framework\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\mukth\\OneDrive\\Desktop\\M1Framework\\playwright.config.js",
+    "rootDir": "C:/Users/mukth/OneDrive/Desktop/M1Framework/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/mukth/OneDrive/Desktop/M1Framework/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/mukth/OneDrive/Desktop/M1Framework/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\mukth\\OneDrive\\Desktop\\M1Framework\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\mukth\\OneDrive\\Desktop\\M1Framework\\tests",
+        "snapshotDir": "C:\\Users\\mukth\\OneDrive\\Desktop\\M1Framework\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "trace": "on-first-retry",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "JSONReport.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "campaigns\\createCampaigns.spec.js",
+      "file": "campaigns/createCampaigns.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create campaign",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18018,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:52:17.554Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "848fcd4761d252fb9203-eee5016013d105c79263",
+          "file": "campaigns/createCampaigns.spec.js",
+          "line": 205,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "contacts\\createContact.spec.js",
+      "file": "contacts/createContact.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create product",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15838,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[ \u001b[32m'Campaigns'\u001b[39m, \u001b[32m'Contacts'\u001b[39m, \u001b[32m'Leads'\u001b[39m, \u001b[32m'Organizations'\u001b[39m, \u001b[32m'Products'\u001b[39m ]\n"
+                    },
+                    {
+                      "text": "[ [ \u001b[32m'Bharathi'\u001b[39m, \u001b[32m'Mukthapuram'\u001b[39m ], [ \u001b[32m'abcd'\u001b[39m, \u001b[32m'xyz'\u001b[39m ] ]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:52:36.611Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b23687be2b8c4774489-59719a48842d74eb6b87",
+          "file": "contacts/createContact.spec.js",
+          "line": 69,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "leads\\createLead.spec.js",
+      "file": "leads/createLead.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create lead",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15676,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[ \u001b[32m'Campaigns'\u001b[39m, \u001b[32m'Contacts'\u001b[39m, \u001b[32m'Leads'\u001b[39m, \u001b[32m'Organizations'\u001b[39m, \u001b[32m'Products'\u001b[39m ]\n"
+                    },
+                    {
+                      "text": "[\n  [ \u001b[32m'Bharathi'\u001b[39m, \u001b[32m'Mukthapuram'\u001b[39m, \u001b[32m'Pentagon Space'\u001b[39m ],\n  [ \u001b[32m'saranya'\u001b[39m, \u001b[32m'meduri'\u001b[39m, \u001b[32m'xyz'\u001b[39m ]\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:52:52.482Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c38a250027ccbefc5fe0-5d5a599271c436be78ff",
+          "file": "leads/createLead.spec.js",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "organizations\\createOrganization.spec.js",
+      "file": "organizations/createOrganization.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create organization",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8554,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:53:08.189Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d692a778700a0d028c1-9e31d1eddb8e350c2b8e",
+          "file": "organizations/createOrganization.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "organizations\\organizationWithIndustry.spec.js",
+      "file": "organizations/organizationWithIndustry.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create industry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14774,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[ \u001b[32m'Campaigns'\u001b[39m, \u001b[32m'Contacts'\u001b[39m, \u001b[32m'Leads'\u001b[39m, \u001b[32m'Organizations'\u001b[39m, \u001b[32m'Products'\u001b[39m ]\n"
+                    },
+                    {
+                      "text": "[\n  [ \u001b[32m'org1'\u001b[39m, \u001b[32m'Telecommunications'\u001b[39m, \u001b[32m'Customer'\u001b[39m ],\n  [ \u001b[32m'org2'\u001b[39m, \u001b[32m'Chemicals'\u001b[39m, \u001b[32m'Reseller'\u001b[39m ]\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:53:16.810Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d401b487dc6039eeb8d4-fe7832ca633c9086ed46",
+          "file": "organizations/organizationWithIndustry.spec.js",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "create organization",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:53:33.044Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d401b487dc6039eeb8d4-17edc799dab754ca187b",
+          "file": "organizations/organizationWithIndustry.spec.js",
+          "line": 40,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "products\\createProduct.spec.js",
+      "file": "products/createProduct.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create Product",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8494,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-28T03:53:44.292Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d10a434aa57238b10d20-0a83a87e8ca70f4223bf",
+          "file": "products/createProduct.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-28T03:52:10.952Z",
+    "duration": 102291.065,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

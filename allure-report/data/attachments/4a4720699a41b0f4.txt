@@ -1,0 +1,5 @@
+[ 'Campaigns', 'Contacts', 'Leads', 'Organizations', 'Products' ]
+[
+  [ 'org1', 'Telecommunications', 'Customer' ],
+  [ 'org2', 'Chemicals', 'Reseller' ]
+]

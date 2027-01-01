@@ -1,0 +1,81 @@
+<testsuites id="" name="" tests="7" failures="1" skipped="0" errors="0" time="134.88427000000001">
+<testsuite name="campaigns\createCampaigns.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="1" failures="0" skipped="0" time="26.678" errors="0">
+<testcase name="create campaign" classname="campaigns\createCampaigns.spec.js" time="26.678">
+</testcase>
+</testsuite>
+<testsuite name="contacts\createContact.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="1" failures="0" skipped="0" time="15.23" errors="0">
+<testcase name="create product" classname="contacts\createContact.spec.js" time="15.23">
+<system-out>
+<![CDATA[[ [32m'Campaigns'[39m, [32m'Contacts'[39m, [32m'Leads'[39m, [32m'Organizations'[39m, [32m'Products'[39m ]
+[ [ [32m'Bharathi'[39m, [32m'Mukthapuram'[39m ], [ [32m'abcd'[39m, [32m'xyz'[39m ] ]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="leads\createLead.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="1" failures="0" skipped="0" time="18.757" errors="0">
+<testcase name="create lead" classname="leads\createLead.spec.js" time="18.757">
+<system-out>
+<![CDATA[[ [32m'Campaigns'[39m, [32m'Contacts'[39m, [32m'Leads'[39m, [32m'Organizations'[39m, [32m'Products'[39m ]
+[
+  [ [32m'Bharathi'[39m, [32m'Mukthapuram'[39m, [32m'Pentagon Space'[39m ],
+  [ [32m'saranya'[39m, [32m'meduri'[39m, [32m'xyz'[39m ]
+]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="organizations\createOrganization.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="1" failures="1" skipped="0" time="13.675" errors="0">
+<testcase name="create organization" classname="organizations\createOrganization.spec.js" time="13.675">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\organizations-createOrganization-create-organization-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium] › organizations\createOrganization.spec.js:3:1 › create organization ──────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('[id="dtlview_Organization Name"]')
+    Expected: "Vtiger985"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" locator('[id="dtlview_Organization Name"]') with timeout 5000ms
+      - waiting for locator('[id="dtlview_Organization Name"]')
+
+
+      17 |   await page.locator('(//input[@value="  Save  "])[2]').click();
+      18 |   // ->verify whether the organization is created in Organization Information page
+    > 19 |   await expect(page.locator('[id="dtlview_Organization Name"]')).toHaveText(org)
+         |                                                                  ^
+      20 |   //  Logout from the application.
+      21 |   await page.locator('[src="themes/softed/images/user.PNG"]').hover();
+      22 |   await page.getByText("Sign Out").click();
+        at C:\Users\mukth\OneDrive\Desktop\M1Framework\tests\organizations\createOrganization.spec.js:19:66
+
+    Error Context: ..\test-results\organizations-createOrganization-create-organization-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="organizations\organizationWithIndustry.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="2" failures="0" skipped="0" time="24.284" errors="0">
+<testcase name="create industry" classname="organizations\organizationWithIndustry.spec.js" time="15.877">
+<system-out>
+<![CDATA[[ [32m'Campaigns'[39m, [32m'Contacts'[39m, [32m'Leads'[39m, [32m'Organizations'[39m, [32m'Products'[39m ]
+[
+  [ [32m'org1'[39m, [32m'Telecommunications'[39m, [32m'Customer'[39m ],
+  [ [32m'org2'[39m, [32m'Chemicals'[39m, [32m'Reseller'[39m ]
+]
+]]>
+</system-out>
+</testcase>
+<testcase name="create organization" classname="organizations\organizationWithIndustry.spec.js" time="8.407">
+</testcase>
+</testsuite>
+<testsuite name="products\createProduct.spec.js" timestamp="2026-12-28T03:58:05.521Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.015" errors="0">
+<testcase name="create Product" classname="products\createProduct.spec.js" time="8.015">
+</testcase>
+</testsuite>
+</testsuites>
